@@ -63,7 +63,7 @@ flowchart LR
     CORE --> CF[SW-IDF-CF<br/>Casa de funcionários]
 ```
 
-- O **MDF** fica na área administrativa. Cada **IDF** atende uma edificação.
+- O **MDF (Main Distribution Frame)** fica na área administrativa. Cada **IDF (Intermediate Distribution Frame)** atende uma edificação.
 - Os troncos levam as VLANs 10, 20, 30, 40, 50, 60 e 99, com a VLAN 999 como nativa.
 - Os diagramas completos estão em `diagramas/`.
 
